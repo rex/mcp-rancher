@@ -116,7 +116,7 @@ env:
 			echo "$(GREEN)✓ Created .env from .env.example$(RESET)"; \
 		else \
 			echo "$(RED)No .env.example to copy from.$(RESET)"; exit 1; \
-		fi \
+		fi; \
 	else \
 		echo "$(YELLOW).env already exists, skipping.$(RESET)"; \
 	fi
